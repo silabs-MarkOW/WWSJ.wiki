@@ -1,3 +1,5 @@
+## Initial Project Creation
+
 1. Select Launcher perspective
 2. Select WSTK debug adapter
 3. Select Overview Tab
@@ -15,6 +17,8 @@
 9. Click "Finish"
 
 ![image](https://github.com/user-attachments/assets/d37637d1-7670-40a4-91ae-efd71e386707)
+
+## GATT Configuration
 
 10. Select "gatt_configuration.bgconf" file
 11. Click left most icon (
@@ -51,3 +55,22 @@
 25. Unselect and then select the Value Length checkbox.  This will automatically set the length correctly.
 
 ![image](https://github.com/user-attachments/assets/a48641ce-e117-45ea-8504-c6d002f5fcbc)
+
+## Software Components
+
+26. Select the .slcp file
+27. Select Software Components tab
+28. Search for "periodic"
+29. Right click pane with Bluetooth
+
+![image](https://github.com/user-attachments/assets/7a9198a7-f2f7-4a5e-b787-6870cc0f24c7)
+
+30. Select ""
+31. Click "Install"
+
+![image](https://github.com/user-attachments/assets/a7d4a563-9e3f-42a9-805f-7599d49ef072)
+
+32. Select ""
+33. Click Install
+
+![image](https://github.com/user-attachments/assets/438fc87b-d9b5-471a-b91c-80f130e0b508)
