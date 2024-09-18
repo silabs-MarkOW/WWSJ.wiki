@@ -56,6 +56,10 @@
 
 ![image](https://github.com/user-attachments/assets/a48641ce-e117-45ea-8504-c6d002f5fcbc)
 
+After changes:
+
+![image](https://github.com/user-attachments/assets/c7e8af81-7767-4fc0-94c7-0246d36cdc49)
+
 ## Software Components
 
 26. Select the .slcp file
@@ -74,3 +78,26 @@
 33. Click Install
 
 ![image](https://github.com/user-attachments/assets/438fc87b-d9b5-471a-b91c-80f130e0b508)
+
+After changes:
+![image](https://github.com/user-attachments/assets/a6f8bc9a-175d-4ac2-bc29-905536f42d76)
+
+## Build
+
+Right click on project name in Project Explorer.  Select Build from menu.
+
+![image](https://github.com/user-attachments/assets/7221b24d-d952-4236-b74b-bee267ac810f)
+
+## Flash to device
+
+Expand Binaries folder, select .hex or .s37, then right-click on file.  Select "Flash to device..." from menu.
+
+![image](https://github.com/user-attachments/assets/32f2e9f0-646a-489d-8e08-a3e81aa458f7)
+
+Select the WSTK debug adapter (not Dev Kit).  Click "OK".
+
+![image](https://github.com/user-attachments/assets/f90c1480-9924-4f26-8352-8f2f87eb16fc)
+
+Click "Program".  Not, it is not necessary to erase before programming.  Programming will automatically page erase as required to update flash image, but leave other pages of flash in changed (for example the bootloader!)
+
+![image](https://github.com/user-attachments/assets/9aca05f3-e3bb-4ef5-82fe-a20969e106ab)
