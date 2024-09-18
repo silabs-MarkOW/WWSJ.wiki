@@ -82,6 +82,10 @@ After changes:
 After changes:
 ![image](https://github.com/user-attachments/assets/a6f8bc9a-175d-4ac2-bc29-905536f42d76)
 
+## Update app.c
+
+[app.c](https://github.com/silabs-MarkOW/WWSJ/blob/main/app.c)
+
 ## Build
 
 Right click on project name in Project Explorer.  Select Build from menu.
